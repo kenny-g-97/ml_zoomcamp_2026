@@ -1,0 +1,12 @@
+[project]
+name = "sklearn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Kenji Flores", email = "kenjiflores20@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "scikit-learn>=1.9.1",
+]
