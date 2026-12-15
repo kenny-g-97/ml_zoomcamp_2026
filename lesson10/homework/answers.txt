@@ -1,0 +1,26 @@
+question 1:
+{'conversion_probability': 0.769799, 'conversion': True}
+
+question 2:
+kind version 0.33.0
+Client Version: v1.37.4
+Kustomize Version: v5.8.1
+
+question 3:
+pod
+
+question 4:
+ClusterIP
+
+question 5:
+kind load docker-image
+
+question 6:
+port - 9696
+
+question 7:
+selector - app: subscription
+{'conversion_probability': 0.769799, 'conversion': True}
+
+question 8:
+max replicas - 3
